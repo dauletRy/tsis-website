@@ -1,0 +1,31 @@
+@startuml
+title Portfolio language selection
+start
+:Visitor opens the website;
+:Load the initial page in the approved default language;
+:Read the saved browser language preference, if available;
+if (Does a readable saved preference exist?) then (yes)
+    if (Is the saved code en, kk or ru,\nshown as EN, KZ or RU in the selector?) then (yes)
+        :Apply the saved language;
+    else (no)
+        :Use the approved default language;
+    endif
+else (no)
+    :Use the approved default language;
+endif
+:Honor the current URL fragment after the content settles;
+
+while (Does the visitor select another language?) is (yes)
+    :Capture the current logical section and heading offset;
+    :Load the selected dictionary from translations.js;
+    :Update visible content and the HTML lang attribute;
+    :Restore the current section and retain focus\non the language control;
+    :Attempt to save the language code in localStorage;
+    if (Was the preference saved?) then (yes)
+        :Keep the preference for future visits on this browser origin;
+    else (no)
+        :Continue using the selected language for the current visit;
+    endif
+endwhile (no)
+stop
+@enduml

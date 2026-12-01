@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="mobile-375" name="Mobile · 375 px">
+    <mxGraphModel grid="1" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="375" pageHeight="2600" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="header" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FAFAFA;strokeColor=#B5B5B5;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="375" height="108" as="geometry"/>
+        </mxCell>
+        <object id="brand" label="Ryskul Daulet" anchor="#home">
+          <mxCell style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=21;fontStyle=1;" vertex="1" parent="1">
+            <mxGeometry x="16" y="12" width="237" height="44" as="geometry"/>
+          </mxCell>
+        </object>
+        <mxCell id="menu-control" value="Menu" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="267" y="12" width="92" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="language-label" value="Language" style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="16" y="58" width="104" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="language-en" value="EN" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="158" y="58" width="65" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="language-kz" value="KZ" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="226" y="58" width="65" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="language-ru" value="RU" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="294" y="58" width="65" height="44" as="geometry"/>
+        </mxCell>
+        <object id="section-home" label="Home  /  #home" anchor="#home">
+          <mxCell style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+            <mxGeometry x="16" y="133" width="343" height="22" as="geometry"/>
+          </mxCell>
+        </object>
+        <mxCell id="hero-name" value="Ryskul Daulet" style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=35;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="16" y="168" width="343" height="49" as="geometry"/>
+        </mxCell>
+        <mxCell id="hero-role" value="Aspiring Machine Learning Engineer" style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=17;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="16" y="220" width="343" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="hero-intro" value="Third-year Information Systems student at KBTU." style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="16" y="259" width="343" height="52" as="geometry"/>
+        </mxCell>
+        <object id="hero-experience" label="View experience" anchor="#experience">
+          <mxCell style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="322" width="343" height="48" as="geometry"/>
+          </mxCell>
+        </object>
+        <object id="hero-contact" label="Contact me" anchor="#contact">
+          <mxCell style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="382" width="343" height="48" as="geometry"/>
+          </mxCell>
+        </object>
+        <mxCell id="portrait" value="Owner portrait&#xa;Placeholder · 4:5&#xa;Pending clearance" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F2F2F2;strokeColor=#777777;dashed=1;dashPattern=6 4;align=center;verticalAlign=middle;spacing=5;fontColor=#303030;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="108" y="452" width="160" height="200" as="geometry"/>
+        </mxCell>
+        <mxCell id="divider-about" value="" style="rounded=0;fillColor=#CFCFCF;strokeColor=none;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="16" y="693" width="343" height="1" as="geometry"/>
+        </mxCell>
+        <object id="section-about" label="About" anchor="#about">
+          <mxCell style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=22;fontStyle=1;" vertex="1" parent="1">
+            <mxGeometry x="16" y="706" width="343" height="32" as="geometry"/>
+          </mxCell>
+        </object>
+        <mxCell id="fragment-about" value="#about" style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="16" y="738" width="343" height="23" as="geometry"/>
+        </mxCell>
+        <mxCell id="about-profile" value="Short profile and spoken languages" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#AAAAAA;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=12;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="16" y="765" width="343" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="divider-education" value="" style="rounded=0;fillColor=#CFCFCF;strokeColor=none;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="16" y="860" width="343" height="1" as="geometry"/>
+        </mxCell>
+        <object id="section-education" label="Education" anchor="#education">
+          <mxCell style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=22;fontStyle=1;" vertex="1" parent="1">
+            <mxGeometry x="16" y="873" width="343" height="32" as="geometry"/>
+          </mxCell>
+        </object>
+        <mxCell id="fragment-education" value="#education" style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="16" y="905" width="343" height="23" as="geometry"/>
+        </mxCell>
+        <mxCell id="education-university" value="KBTU / Information Systems" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#AAAAAA;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=12;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="16" y="932" width="343" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="education-school" value="Taraz Bilim-Innovation Lyceum&#xa;2019–2024 · Altyn Belgi" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#AAAAAA;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=12;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="16" y="1006" width="343" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="divider-technical-background" value="" style="rounded=0;fillColor=#CFCFCF;strokeColor=none;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="16" y="1111" width="343" height="1" as="geometry"/>
+        </mxCell>
+        <object id="section-technical-background" label="Technical Background" anchor="#technical-background">
+          <mxCell style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=22;fontStyle=1;" vertex="1" parent="1">
+            <mxGeometry x="16" y="1124" width="343" height="32" as="geometry"/>
+          </mxCell>
+        </object>
+        <mxCell id="fragment-technical-background" value="#technical-background" style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="16" y="1156" width="343" height="23" as="geometry"/>
+        </mxCell>
+        <mxCell id="technical-courses" value="Completed courses" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#AAAAAA;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=12;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="16" y="1183" width="343" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="technical-qa" value="QA knowledge and tools" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#AAAAAA;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=12;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="16" y="1243" width="343" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="technical-projects" value="Verified projects and links, if available" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#AAAAAA;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=12;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="16" y="1303" width="343" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="divider-experience" value="" style="rounded=0;fillColor=#CFCFCF;strokeColor=none;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="16" y="1386" width="343" height="1" as="geometry"/>
+        </mxCell>
+        <object id="section-experience" label="Experience" anchor="#experience">
+          <mxCell style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=22;fontStyle=1;" vertex="1" parent="1">
+            <mxGeometry x="16" y="1399" width="343" height="32" as="geometry"/>
+          </mxCell>
+        </object>
+        <mxCell id="fragment-experience" value="#experience" style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="16" y="1431" width="343" height="23" as="geometry"/>
+        </mxCell>
+        <mxCell id="experience-card" value="QA Engineer Intern at a1qa&#xa;June–July 2026 · Online&#xa;Owner-approved factual summary" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#AAAAAA;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=12;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="16" y="1458" width="343" height="92" as="geometry"/>
+        </mxCell>
+        <mxCell id="divider-interests" value="" style="rounded=0;fillColor=#CFCFCF;strokeColor=none;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="16" y="1585" width="343" height="1" as="geometry"/>
+        </mxCell>
+        <object id="section-interests" label="Interests" anchor="#interests">
+          <mxCell style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=22;fontStyle=1;" vertex="1" parent="1">
+            <mxGeometry x="16" y="1598" width="343" height="32" as="geometry"/>
+          </mxCell>
+        </object>
+        <mxCell id="fragment-interests" value="#interests" style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="16" y="1630" width="343" height="23" as="geometry"/>
+        </mxCell>
+        <mxCell id="interests-cube" value="Rubik’s cube photo placeholder · Pending clearance" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F2F2F2;strokeColor=#777777;dashed=1;dashPattern=6 4;align=center;verticalAlign=middle;spacing=5;fontColor=#303030;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="16" y="1657" width="343" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="interests-gym" value="Gym photo placeholder · Pending clearance" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F2F2F2;strokeColor=#777777;dashed=1;dashPattern=6 4;align=center;verticalAlign=middle;spacing=5;fontColor=#303030;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="16" y="1733" width="343" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="interests-other" value="Chess · Reading · Volleyball" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#AAAAAA;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=12;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="16" y="1809" width="343" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="interests-blog" value="Telegram reading blog ↗" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="16" y="1869" width="343" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="interests-dance" value="School dance video ↗" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="16" y="1925" width="343" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="divider-future-goals" value="" style="rounded=0;fillColor=#CFCFCF;strokeColor=none;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="16" y="2004" width="343" height="1" as="geometry"/>
+        </mxCell>
+        <object id="section-future-goals" label="Future Goals" anchor="#future-goals">
+          <mxCell style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=22;fontStyle=1;" vertex="1" parent="1">
+            <mxGeometry x="16" y="2017" width="343" height="32" as="geometry"/>
+          </mxCell>
+        </object>
+        <mxCell id="fragment-future-goals" value="#future-goals" style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="16" y="2049" width="343" height="23" as="geometry"/>
+        </mxCell>
+        <mxCell id="goals-career" value="Machine learning career direction" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#AAAAAA;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=12;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="16" y="2076" width="343" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="divider-contact" value="" style="rounded=0;fillColor=#CFCFCF;strokeColor=none;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="16" y="2166" width="343" height="1" as="geometry"/>
+        </mxCell>
+        <object id="section-contact" label="Contact" anchor="#contact">
+          <mxCell style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=22;fontStyle=1;" vertex="1" parent="1">
+            <mxGeometry x="16" y="2179" width="343" height="32" as="geometry"/>
+          </mxCell>
+        </object>
+        <mxCell id="fragment-contact" value="#contact" style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="16" y="2211" width="343" height="23" as="geometry"/>
+        </mxCell>
+        <mxCell id="contact-github" value="GitHub ↗" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="16" y="2238" width="343" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="contact-telegram" value="Telegram ↗" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="16" y="2294" width="343" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="footer" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FAFAFA;strokeColor=#B5B5B5;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="0" y="2386" width="375" height="184" as="geometry"/>
+        </mxCell>
+        <mxCell id="footer-brand" value="Ryskul Daulet" style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="16" y="2396" width="343" height="42" as="geometry"/>
+        </mxCell>
+        <object id="footer-home" label="Back to Home" anchor="#home">
+          <mxCell style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+            <mxGeometry x="16" y="2444" width="343" height="44" as="geometry"/>
+          </mxCell>
+        </object>
+        <mxCell id="footer-github" value="GitHub ↗" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="16" y="2500" width="164" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="footer-telegram" value="Telegram ↗" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="195" y="2500" width="164" height="44" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mobile-menu-375" name="Expanded menu · 375 px">
+    <mxGraphModel grid="1" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="375" pageHeight="660" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="header" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FAFAFA;strokeColor=#B5B5B5;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="375" height="108" as="geometry"/>
+        </mxCell>
+        <object id="brand" label="Ryskul Daulet" anchor="#home">
+          <mxCell style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=21;fontStyle=1;" vertex="1" parent="1">
+            <mxGeometry x="16" y="12" width="237" height="44" as="geometry"/>
+          </mxCell>
+        </object>
+        <mxCell id="menu-control" value="Close menu" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="267" y="12" width="92" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="language-label" value="Language" style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="16" y="58" width="104" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="language-en" value="EN" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="158" y="58" width="65" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="language-kz" value="KZ" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="226" y="58" width="65" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="language-ru" value="RU" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="294" y="58" width="65" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="menu-panel" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FAFAFA;strokeColor=#B5B5B5;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="16" y="120" width="343" height="420" as="geometry"/>
+        </mxCell>
+        <object id="nav-home" label="Home" anchor="#home">
+          <mxCell style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+            <mxGeometry x="24" y="128" width="327" height="44" as="geometry"/>
+          </mxCell>
+        </object>
+        <object id="nav-about" label="About" anchor="#about">
+          <mxCell style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+            <mxGeometry x="24" y="178" width="327" height="44" as="geometry"/>
+          </mxCell>
+        </object>
+        <object id="nav-education" label="Education" anchor="#education">
+          <mxCell style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+            <mxGeometry x="24" y="228" width="327" height="44" as="geometry"/>
+          </mxCell>
+        </object>
+        <object id="nav-technical-background" label="Technical Background" anchor="#technical-background">
+          <mxCell style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+            <mxGeometry x="24" y="278" width="327" height="44" as="geometry"/>
+          </mxCell>
+        </object>
+        <object id="nav-experience" label="Experience" anchor="#experience">
+          <mxCell style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+            <mxGeometry x="24" y="328" width="327" height="44" as="geometry"/>
+          </mxCell>
+        </object>
+        <object id="nav-interests" label="Interests" anchor="#interests">
+          <mxCell style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+            <mxGeometry x="24" y="378" width="327" height="44" as="geometry"/>
+          </mxCell>
+        </object>
+        <object id="nav-future-goals" label="Future Goals" anchor="#future-goals">
+          <mxCell style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+            <mxGeometry x="24" y="428" width="327" height="44" as="geometry"/>
+          </mxCell>
+        </object>
+        <object id="nav-contact" label="Contact" anchor="#contact">
+          <mxCell style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#777777;align=center;verticalAlign=middle;spacing=3;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+            <mxGeometry x="24" y="478" width="327" height="44" as="geometry"/>
+          </mxCell>
+        </object>
+        <mxCell id="menu-flow-cue" value="Home content follows the expanded menu in the page flow." style="text;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontColor=#303030;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="16" y="562" width="343" height="48" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

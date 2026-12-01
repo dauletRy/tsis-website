@@ -1,0 +1,37 @@
+@startuml
+left to right direction
+actor Visitor
+
+node "Visitor's browser" {
+    component "Browser" as Browser
+    component "Browser Web Storage API\nlocalStorage: language preference only" as Preference
+}
+
+node "InfinityFree static hosting" as Hosting {
+    package "Portfolio files" {
+        component "index.html\nSemantic page structure" as HTML
+        component "styles.css\nResponsive presentation" as CSS
+        component "main.js\nNavigation and language switching" as JS
+        component "translations.js\nEnglish, Kazakh and Russian content" as Translations
+        folder "images/\nApproved local photographs and assets" as Images
+    }
+}
+
+package "External services" {
+    component "GitHub" as GitHub
+    component "Telegram" as Telegram
+    component "YouTube" as YouTube
+}
+
+Visitor --> Browser : uses
+Browser --> Hosting : requests static files over HTTPS
+HTML ..> CSS : loads
+HTML ..> JS : loads
+HTML ..> Images : references
+JS ..> Translations : reads dictionary
+JS ..> HTML : updates text and language
+JS ..> Preference : reads and writes language code
+Browser ..> GitHub : follows approved link
+Browser ..> Telegram : follows approved link
+Browser ..> YouTube : follows approved link
+@enduml

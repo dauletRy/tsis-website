@@ -1,0 +1,49 @@
+# Operating-system metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local editor and workspace files
+/.vscode/
+/.vs/
+/.idea/
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# Temporary files, logs, and caches
+*.tmp
+*.temp
+*.log
+.cache/
+.temp/
+.tmp/
+/tmp/
+__pycache__/
+
+# Local environment and credential files
+.env
+.env.*
+!.env.example
+.envrc
+.npmrc.local
+credentials.json
+secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dependencies, build output, and temporary test reports
+node_modules/
+/dist/
+/build/
+/coverage/
+/test-results/
+/playwright-report/
+/playwright/.cache/
+
+# Restricted scans already held locally
+/images/ielts certificate.png
+/images/turkish certificate.png

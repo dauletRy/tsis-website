@@ -1,0 +1,17 @@
+flowchart TB
+    Portfolio["Ryskul Daulet — Personal Portfolio"]
+    Portfolio --> Home["Home · #home"]
+    Portfolio --> About["About · #about"]
+    Portfolio --> Education["Education · #education"]
+    Portfolio --> Technical["Technical Background · #technical-background"]
+    Portfolio --> Experience["Experience · #experience"]
+    Portfolio --> Interests["Interests · #interests"]
+    Portfolio --> Goals["Future Goals · #future-goals"]
+    Portfolio --> Contact["Contact · #contact"]
+
+    subgraph Shared["Shared across all eight sections"]
+        Navigation["Global navigation · links to all eight anchors"]
+        Languages["Language selector · EN / KZ / RU"]
+        Footer["Footer · approved social links"]
+    end
+    Portfolio --- Shared

@@ -1,0 +1,30 @@
+@startuml
+left to right direction
+actor Visitor
+
+rectangle "Ryskul Daulet — Personal Portfolio" {
+    usecase "View Home" as Home
+    usecase "Browse About" as About
+    usecase "View Education" as Education
+    usecase "Browse Technical Background" as Technical
+    usecase "View Experience" as Experience
+    usecase "Explore Interests" as Interests
+    usecase "View Future Goals" as Goals
+    usecase "View Contact" as Contact
+    usecase "Navigate between sections" as Navigate
+    usecase "Switch website language" as Language
+    usecase "Follow approved external links" as External
+}
+
+Visitor -- Home
+Visitor -- About
+Visitor -- Education
+Visitor -- Technical
+Visitor -- Experience
+Visitor -- Interests
+Visitor -- Goals
+Visitor -- Contact
+Visitor -- Navigate
+Visitor -- Language
+Visitor -- External
+@enduml
