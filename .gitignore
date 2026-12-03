@@ -49,5 +49,8 @@ node_modules/
 /images/turkish certificate.png
 /images/reading a book (1).jpg
 
+# Local portfolio image directory
+/images/
+
 # Private source documents
 /private-reference/
