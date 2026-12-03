@@ -52,5 +52,7 @@ node_modules/
 # Local portfolio image directory
 /images/
 
-# Private source documents
+# Private source documents and local assignment evidence
 /private-reference/
+/submission/
+/codex-session-*.md

@@ -4,7 +4,7 @@ An individual personal portfolio project for Software Engineering TSIS #01 at Ka
 
 ## Current status
 
-The portfolio supports English, Kazakh, and Russian locally. It includes a responsive navigation menu, current-section indicators, and a keyboard-operable photo lightbox. Final publication review and deployment remain pending.
+The portfolio supports English, Kazakh, and Russian locally. It includes a responsive navigation menu, current-section indicators, and a keyboard-operable photo lightbox. Local T6 testing and the T7 AI evaluation are documented below. InfinityFree deployment and live verification remain pending.
 
 ## Website structure
 
@@ -29,7 +29,7 @@ English is the default and the fallback when JavaScript or preference storage is
 |---|---|---|
 | Exists | `docs/` | Requirements, design, diagrams, wireframes, and internal planning records |
 | Exists | `images/` | Local source assets. Review each asset before publication. |
-| Exists | `evidence/` | Local directory for test and submission evidence |
+| Local only | `test-results/`, `submission/` | Ignored QA evidence and private instructor deliverables |
 | Exists | `index.html` | Semantic page structure, section anchors, and English content |
 | Exists | `assets/css/styles.css` | Responsive layout and visual styles |
 | Exists | `assets/js/main.js` | Navigation, language switching, photo lightbox, clipboard controls, and motion preferences |
@@ -37,23 +37,32 @@ English is the default and the fallback when JavaScript or preference storage is
 
 ## Local development
 
-To preview the site locally, serve the project root over loopback HTTP. With Python 3 installed on Windows, run the following from PowerShell.
+To preview the site locally, copy the approved runtime files into a separate release directory. With Python 3 installed on Windows, run the following from PowerShell, using the actual release directory name.
 
 ```powershell
-py -m http.server 8000 --bind 127.0.0.1
+py -m http.server 8000 --bind 127.0.0.1 --directory "$env:TEMP	sis-01-release"
 ```
 
 Open `http://127.0.0.1:8000/` in a browser. Press Ctrl+C to stop the server. The site requires no build step.
 
 ## Planned deployment
 
-Deployment is pending. The site is planned for a free InfinityFree subdomain over HTTPS. Supply the cleared `images/` files separately during deployment and preserve their relative paths. Git ignores new files under `images/`. Previously tracked images remain in Git and require separate handling before any public repository release. Upload only the website files and individually cleared assets. Keep `private-reference/`, internal documentation, local evidence, and uncleared images outside the public deployment.
+Deployment is planned for a free InfinityFree subdomain over HTTPS. The runtime consists of `index.html`, `assets/css/styles.css`, `assets/js/main.js`, `assets/js/translations.js`, and the six approved images listed below. Copy only these files into the release directory, then upload its contents to the hosting document root. Preserve relative paths and filename case.
+
+- `images/main-photo-public.png`
+- `images/rubiks-cube-public.png`
+- `images/gym.png` and `images/gym2.png`
+- `images/book1.jpg` and `images/book2.jpg`
+
+Git ignores the local image directory. Earlier commits still contain restricted image copies, and their history requires separate remediation. Keep Git metadata, private references, internal documentation, raw evidence and submission files outside the hosting document root.
 
 ## Project documentation
 
 - [Requirements and Agile plan](docs/01-requirements-and-agile-plan.md)
 - [Content inventory, privacy, and ethics plan (internal)](docs/02-content-inventory-privacy-and-ethics.md)
 - [Software design and UML](docs/03-software-design.md)
+- [T6 testing and quality assurance](docs/06-testing-and-quality-assurance.md)
+- [T7 AI collaboration and evaluation](docs/07-ai-collaboration-and-evaluation.md)
 - [Sitemap](docs/diagrams/portfolio-sitemap.mmd)
 - [Use-case diagram](docs/diagrams/portfolio-use-case.puml), [component diagram](docs/diagrams/portfolio-components.puml), and [language-switching activity diagram](docs/diagrams/portfolio-language-activity.puml)
 - [Desktop wireframe](docs/wireframes/desktop-wireframe.md) and [mobile wireframe](docs/wireframes/mobile-wireframe.md)

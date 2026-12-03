@@ -324,7 +324,7 @@ const portfolioTranslations = {
     "contact.intro": "Бағдарламалық жасақтама, технология немесе жаңа мүмкіндіктер жайлы сөйлескіңіз келсе, не жай ғана пікір алмасқыңыз келсе, хатыңызды қуана оқимын.",
     "contact.email.title": "Электрондық пошта",
     "contact.email.address": "dauletryskul06@gmail.com",
-    "contact.email.label": "dauletryskul06@gmail.com мекенжайына хат жазу",
+    "contact.email.label": "Маған хат жазыңыз (dauletryskul06@gmail.com)",
     "contact.email.write": "Маған хат жазыңыз",
     "contact.email.copy": "Мекенжайды көшіру",
     "contact.email.copySuccess": "Мекенжай көшірілді!",
