@@ -5,9 +5,19 @@ const wideNavigation = window.matchMedia("(min-width: 56.25rem)");
 const navigationLinks = Array.from(navigation.querySelectorAll("a"));
 const sections = navigationLinks.map((link) => document.getElementById(link.hash.slice(1)));
 
+function menuIsOpen() {
+  return menuButton.getAttribute("aria-expanded") === "true";
+}
+
+function updateHeaderOffset() {
+  if (menuIsOpen()) return;
+  document.documentElement.style.setProperty("--header-height", `${header.offsetHeight}px`);
+}
+
 function setMenu(open) {
   menuButton.setAttribute("aria-expanded", String(open));
   navigation.hidden = !wideNavigation.matches && !open;
+  updateHeaderOffset();
 }
 
 function updateMenuLayout() {
@@ -34,12 +44,7 @@ function markCurrentSection(sectionId) {
 
 let pendingUpdate = false;
 
-function updateCurrentSection() {
-  pendingUpdate = false;
-
-  // Keep the location stable while the expanded mobile menu covers the reading area.
-  if (menuButton.getAttribute("aria-expanded") === "true") return;
-
+function getReadingSection() {
   const readingLine = header.getBoundingClientRect().bottom + 48;
   const pageBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
   let current;
@@ -62,7 +67,30 @@ function updateCurrentSection() {
       : sections[sections.length - 1];
   }
 
-  markCurrentSection((current || sections[0]).id);
+  return current || sections[0];
+}
+
+function getReadingHeading(section) {
+  const projects = section.querySelector(".selected-projects");
+  const readingLine = header.getBoundingClientRect().bottom + 48;
+  const isAtReadingLine = (element) => {
+    const bounds = element.getBoundingClientRect();
+    return bounds.top <= readingLine && bounds.bottom > readingLine;
+  };
+
+  if (projects && isAtReadingLine(projects)) {
+    const card = Array.from(projects.querySelectorAll(".project-card")).find(isAtReadingLine);
+    return document.getElementById((card || projects).getAttribute("aria-labelledby"));
+  }
+  return document.getElementById(section.getAttribute("aria-labelledby"));
+}
+
+function updateCurrentSection() {
+  pendingUpdate = false;
+
+  // Keep the location stable while the expanded mobile menu covers the reading area.
+  if (menuIsOpen()) return;
+  markCurrentSection(getReadingSection().id);
 }
 
 function scheduleLocationUpdate() {
@@ -72,13 +100,12 @@ function scheduleLocationUpdate() {
 }
 
 menuButton.addEventListener("click", () => {
-  const open = menuButton.getAttribute("aria-expanded") === "true";
-  setMenu(!open);
+  setMenu(!menuIsOpen());
   scheduleLocationUpdate();
 });
 
 document.addEventListener("keydown", (event) => {
-  if (event.key !== "Escape" || menuButton.getAttribute("aria-expanded") !== "true") return;
+  if (event.key !== "Escape" || !menuIsOpen()) return;
   setMenu(false);
   menuButton.focus();
   scheduleLocationUpdate();
@@ -115,26 +142,33 @@ const contactAddress = document.getElementById("contact-address");
 const copyStatus = document.getElementById("contact-copy-status");
 const copySuccess = document.getElementById("contact-copy-success");
 const copyError = document.getElementById("contact-copy-error");
+let copyFeedback;
 
 copyEmail.addEventListener("click", async () => {
+  copyFeedback = undefined;
   copyStatus.textContent = "";
 
   try {
     await navigator.clipboard.writeText(contactAddress.textContent.trim());
-    copyStatus.textContent = copySuccess.textContent;
+    copyFeedback = copySuccess;
   } catch {
-    copyStatus.textContent = copyError.textContent;
+    copyFeedback = copyError;
   }
+  copyStatus.textContent = copyFeedback.textContent;
 });
 copyEmail.hidden = false;
 
 const photoViewer = document.getElementById("photo-viewer");
+const viewerMedia = photoViewer.querySelector(".viewer-media");
+const viewerCaption = photoViewer.querySelector(".viewer-caption");
+let photoTrigger;
+
+function updateViewerText(photo) {
+  photo.alt = photoTrigger.querySelector("img").alt;
+  viewerCaption.textContent = photoTrigger.closest("figure").querySelector("figcaption").textContent;
+}
 
 if (typeof photoViewer.showModal === "function") {
-  const viewerMedia = photoViewer.querySelector(".viewer-media");
-  const viewerCaption = photoViewer.querySelector(".viewer-caption");
-  let photoTrigger;
-
   document.querySelectorAll("[data-photo]").forEach((link) => {
     link.setAttribute("aria-haspopup", "dialog");
     link.addEventListener("click", (event) => {
@@ -146,9 +180,8 @@ if (typeof photoViewer.showModal === "function") {
 
       const photo = document.createElement("img");
       photo.src = link.href;
-      photo.alt = link.querySelector("img").alt;
+      updateViewerText(photo);
       viewerMedia.replaceChildren(photo);
-      viewerCaption.textContent = link.closest("figure").querySelector("figcaption").textContent;
       photoViewer.showModal();
     });
   });
@@ -160,6 +193,83 @@ if (typeof photoViewer.showModal === "function") {
     viewerMedia.replaceChildren();
     photoTrigger?.focus({ preventScroll: true });
   });
+}
+
+const languageSwitcher = document.getElementById("language-switcher");
+const languageOptions = languageSwitcher.querySelectorAll('input[type="radio"]');
+const languageStorageKey = "portfolio-language";
+
+function readLanguage() {
+  try {
+    const saved = localStorage.getItem(languageStorageKey);
+    if (Object.hasOwn(portfolioTranslations, saved)) return saved;
+  } catch {
+    // The site still works if the browser blocks access to storage.
+  }
+  return "en";
+}
+
+function applyLanguage(language) {
+  const dictionary = portfolioTranslations[language];
+  for (const element of document.querySelectorAll("[data-i18n]")) {
+    element.textContent = dictionary[element.dataset.i18n];
+  }
+  for (const attribute of ["content", "aria-label", "alt"]) {
+    const hook = `data-i18n-${attribute}`;
+    for (const element of document.querySelectorAll(`[${hook}]`)) {
+      element.setAttribute(attribute, dictionary[element.getAttribute(hook)]);
+    }
+  }
+
+  document.documentElement.lang = language;
+  for (const option of languageOptions) {
+    option.checked = option.value === language;
+  }
+  if (copyFeedback) copyStatus.textContent = copyFeedback.textContent;
+  if (photoViewer.open) updateViewerText(viewerMedia.querySelector("img"));
+  updateHeaderOffset();
+}
+
+if (typeof portfolioTranslations !== "undefined") {
+  let translationFrame;
+  languageSwitcher.hidden = false;
+  applyLanguage(readLanguage());
+
+  languageSwitcher.addEventListener("change", (event) => {
+    const option = event.target;
+    const language = option.value;
+    if (!Object.hasOwn(portfolioTranslations, language)) return;
+
+    const section = menuIsOpen()
+      ? sections.find((_, index) => navigationLinks[index].hasAttribute("aria-current")) || sections[0]
+      : getReadingSection();
+    const heading = getReadingHeading(section);
+    const previousOffset = heading.getBoundingClientRect().top;
+
+    // Keep browser scroll anchoring from shifting the explicitly restored position.
+    document.documentElement.classList.add("is-translating");
+    applyLanguage(language);
+    option.focus({ preventScroll: true });
+    window.scrollBy({ top: heading.getBoundingClientRect().top - previousOffset, behavior: "instant" });
+    cancelAnimationFrame(translationFrame);
+    translationFrame = requestAnimationFrame(() => {
+      translationFrame = requestAnimationFrame(() => {
+        document.documentElement.classList.remove("is-translating");
+      });
+    });
+    scheduleLocationUpdate();
+
+    try {
+      localStorage.setItem(languageStorageKey, language);
+    } catch {
+      // The selection already applies to the current document.
+    }
+  });
+}
+
+if ("ResizeObserver" in window) {
+  const headerResize = new ResizeObserver(updateHeaderOffset);
+  headerResize.observe(header);
 }
 
 // Cards stay visible by default. The observer adds a short entrance when motion is welcome.

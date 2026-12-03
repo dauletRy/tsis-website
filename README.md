@@ -4,7 +4,7 @@ An individual personal portfolio project for Software Engineering TSIS #01 at Ka
 
 ## Current status
 
-An English-only interactive implementation is available locally. It includes a responsive navigation menu, current-section indicators, and a keyboard-operable photo lightbox. Kazakh and Russian localization, final verification, and deployment remain pending.
+The portfolio supports English, Kazakh, and Russian locally. It includes a responsive navigation menu, current-section indicators, and a keyboard-operable photo lightbox. Final publication review and deployment remain pending.
 
 ## Website structure
 
@@ -19,7 +19,9 @@ The portfolio uses single-page anchor navigation with eight sections in this ord
 7. Future Goals
 8. Contact
 
-The static site uses semantic HTML5, CSS3, and vanilla JavaScript. The HTML includes translation hooks for the planned localization. That work will add a language selector, preserve the current section when switching languages, and store only the selected language code in the browser.
+The static site uses semantic HTML5, CSS3, and vanilla JavaScript. The header language selector switches the interface, metadata, and accessibility text in place. Section links stay the same, and changing language preserves the current reading position as closely as the translated layout allows.
+
+English is the default and the fallback when JavaScript or preference storage is unavailable. The site uses the single localStorage key `portfolio-language` and stores only a supported language code (`en`, `kk`, or `ru`). A blocked write still lets visitors switch languages for the current page.
 
 ## File organization
 
@@ -30,8 +32,8 @@ The static site uses semantic HTML5, CSS3, and vanilla JavaScript. The HTML incl
 | Exists | `evidence/` | Local directory for test and submission evidence |
 | Exists | `index.html` | Semantic page structure, section anchors, and English content |
 | Exists | `assets/css/styles.css` | Responsive layout and visual styles |
-| Exists | `assets/js/main.js` | Menu, active-section tracking, photo lightbox, and motion preferences |
-| Planned | `assets/js/translations.js` | English, Kazakh, and Russian translation dictionary |
+| Exists | `assets/js/main.js` | Navigation, language switching, photo lightbox, clipboard controls, and motion preferences |
+| Exists | `assets/js/translations.js` | English, Kazakh, and Russian translation dictionaries |
 
 ## Local development
 
