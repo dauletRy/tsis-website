@@ -110,6 +110,24 @@ document.documentElement.classList.add("is-enhanced");
 updateMenuLayout();
 scheduleLocationUpdate();
 
+const copyEmail = document.getElementById("contact-copy");
+const contactAddress = document.getElementById("contact-address");
+const copyStatus = document.getElementById("contact-copy-status");
+const copySuccess = document.getElementById("contact-copy-success");
+const copyError = document.getElementById("contact-copy-error");
+
+copyEmail.addEventListener("click", async () => {
+  copyStatus.textContent = "";
+
+  try {
+    await navigator.clipboard.writeText(contactAddress.textContent.trim());
+    copyStatus.textContent = copySuccess.textContent;
+  } catch {
+    copyStatus.textContent = copyError.textContent;
+  }
+});
+copyEmail.hidden = false;
+
 const photoViewer = document.getElementById("photo-viewer");
 
 if (typeof photoViewer.showModal === "function") {

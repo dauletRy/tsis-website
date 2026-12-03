@@ -145,6 +145,25 @@ button { font: inherit; }
   padding-block: clamp(3.25rem, 7vw, 6.5rem) clamp(2.75rem, 7vw, 6rem);
 }
 
+.hero-identity {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.65rem, 1.4vw, 1.25rem);
+  margin-block: 0.65rem 1.35rem;
+}
+
+.hero-portrait {
+  flex: none;
+  width: clamp(5.375rem, 18vw, 10rem);
+  height: auto;
+  aspect-ratio: 1;
+  border: 3px solid var(--surface);
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--rule), 0 0.35rem 0.9rem rgb(32 37 46 / 12%);
+  object-fit: cover;
+  object-position: 50% 45%;
+}
+
 .eyebrow {
   color: var(--accent);
   font-size: 0.875rem;
@@ -153,7 +172,6 @@ button { font: inherit; }
 }
 
 .hero h1 {
-  margin-block: 0.65rem 1.35rem;
   font-family: var(--serif);
   font-size: clamp(3.6rem, 10.4vw, 9rem);
   font-weight: 400;
@@ -339,15 +357,6 @@ button { font: inherit; }
 
 .experience-entry li + li { margin-top: 0.45rem; }
 
-.contact-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  gap: 0.65rem;
-}
-
-.contact-email { max-width: 100%; overflow-wrap: anywhere; }
-
 .interests-section {
   padding-block: clamp(2.25rem, 5vw, 4.6rem);
   border-top: 1px solid var(--rule);
@@ -391,6 +400,8 @@ button { font: inherit; }
   grid-template-columns: minmax(0, 1fr);
   gap: 0.9rem;
 }
+
+.achievement-grid { align-items: start; }
 
 .achievement-card {
   display: grid;
@@ -440,7 +451,7 @@ button { font: inherit; }
 
 .achievement-card p:last-of-type { color: var(--muted); }
 
-.achievement-card a {
+.achievement-chess a {
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
@@ -455,6 +466,11 @@ button { font: inherit; }
   border-radius: 0.45rem;
   background: var(--surface);
   box-shadow: 0 0.2rem 0.8rem rgb(32 37 46 / 6%);
+}
+
+.achievement-cube .photo-card {
+  width: 100%;
+  margin-top: 0.85rem;
 }
 
 .photo-link {
@@ -474,6 +490,8 @@ button { font: inherit; }
 
 .photo-fitness img { object-fit: cover; object-position: center 62%; }
 .photo-book img { object-fit: contain; }
+.photo-cube { aspect-ratio: 4 / 3; }
+.photo-cube img { object-fit: cover; object-position: center 44%; }
 
 .photo-expand {
   position: absolute;
@@ -606,6 +624,112 @@ button { font: inherit; }
 
 .viewer-caption { margin-top: 0.5rem; color: var(--muted); }
 
+.contact-section {
+  margin-bottom: clamp(2.25rem, 5vw, 4.6rem);
+  padding: clamp(1.25rem, 4.8vw, 4rem);
+  border-radius: 0.55rem;
+  background: #17274C;
+  color: #FFF;
+}
+
+.contact-section h2 {
+  width: fit-content;
+  max-width: 100%;
+  font: 400 clamp(2.45rem, 6.3vw, 5.8rem) / 1 var(--serif);
+  letter-spacing: -0.055em;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+
+.contact-section h2:focus-visible,
+.contact-github:focus-visible { outline-color: #C6D5FF; }
+
+.contact-intro {
+  max-width: 52ch;
+  margin-top: 0.9rem;
+  color: #DAE3FC;
+  font-size: clamp(1rem, 1.8vw, 1.2rem);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.9rem;
+  margin-top: clamp(1.4rem, 3.5vw, 2.75rem);
+}
+
+.contact-card {
+  min-width: 0;
+  padding: clamp(1rem, 2.4vw, 1.75rem);
+  border: 1px solid transparent;
+  border-radius: 0.4rem;
+  overflow-wrap: anywhere;
+}
+
+.contact-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.contact-card-heading h3 { font-size: clamp(1rem, 2vw, 1.3rem); }
+
+.contact-icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2.65rem;
+  height: 2.65rem;
+  border-radius: 0.35rem;
+}
+
+.contact-icon svg { width: 1.3rem; height: 1.3rem; }
+
+.contact-email {
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.contact-email .contact-icon { background: var(--wash); color: var(--accent-strong); }
+
+.contact-address {
+  margin-top: 0.7rem;
+  font-size: clamp(1rem, 2.3vw, 1.65rem);
+  font-weight: 650;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.contact-copy { background: var(--surface); cursor: pointer; }
+.contact-copy:active { background: #DCE5FD; color: var(--accent-strong); }
+.contact-actions .action-primary:active { background: var(--navy); }
+
+.contact-status:not(:empty) {
+  margin-top: 0.7rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.contact-github {
+  display: block;
+  border-color: #566894;
+  background: #233763;
+  color: #FFF;
+  text-decoration: none;
+}
+
+.contact-github .contact-icon { background: #18284D; }
+.contact-github h3 { text-decoration: underline; text-decoration-color: #AFC4FF; }
+.contact-github p { margin-top: 0.75rem; color: #DAE3FC; }
+.contact-github:hover { border-color: #A7BCEB; background: #2D457A; color: #FFF; }
+.contact-github:hover h3, .contact-github:focus-visible h3 { text-decoration-color: currentColor; }
+.contact-github:active { background: #192B53; }
+
 .site-footer {
   border-top: 1px solid var(--rule);
 }
@@ -634,6 +758,10 @@ button { font: inherit; }
   .dance-preview time { grid-column: auto; }
 }
 
+@media (min-width: 48rem) {
+  .contact-grid { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+}
+
 @media (min-width: 56.25rem) {
   .header-layout {
     grid-template-columns: auto minmax(0, 1fr);
@@ -656,6 +784,7 @@ button { font: inherit; }
   }
 
   .hero { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+  .hero-portrait { width: clamp(10.5rem, 13vw, 11.5rem); }
   .editorial-section { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
   .interest-feature { grid-template-columns: minmax(0, 1fr) minmax(0, 2.5fr); }
   .is-enhanced { scroll-padding-top: 6.5rem; }
@@ -666,6 +795,8 @@ button { font: inherit; }
   .action, .site-nav a, .photo-expand, .dance-preview {
     transition: color 140ms, background-color 140ms, border-color 140ms;
   }
+  .contact-github { transition: background-color 160ms, border-color 160ms, transform 160ms; }
+  .contact-github:hover { transform: translateY(-2px); }
   .is-revealing { animation: card-reveal 420ms ease-out; }
 }
 

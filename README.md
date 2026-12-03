@@ -45,7 +45,7 @@ Open `http://127.0.0.1:8000/` in a browser. Press Ctrl+C to stop the server. The
 
 ## Planned deployment
 
-Deployment is pending. The site is planned for a free InfinityFree subdomain over HTTPS. Upload only the website files and individually cleared assets. Keep `private-reference/`, internal documentation, local evidence, and uncleared images outside the public deployment.
+Deployment is pending. The site is planned for a free InfinityFree subdomain over HTTPS. Supply the cleared `images/` files separately during deployment and preserve their relative paths. Git ignores new files under `images/`. Previously tracked images remain in Git and require separate handling before any public repository release. Upload only the website files and individually cleared assets. Keep `private-reference/`, internal documentation, local evidence, and uncleared images outside the public deployment.
 
 ## Project documentation
 

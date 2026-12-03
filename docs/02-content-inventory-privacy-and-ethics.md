@@ -70,8 +70,10 @@ About lists these as spoken-language skills. The interface is currently English-
 | `images/gym.png` | Selected for Fitness. Gym mirror photo beside a cable machine. |
 | `images/gym2.png` | Selected for Fitness. Barbell squat in a rack. |
 | `images/cubik rube.png` | Excluded from the site and deployment. Third-party photo permission is unconfirmed. |
+| `images/rubiks-cube-public.png` | Selected for Achievements. A separate edited copy obscures the identifiable bystander. |
 | `images/reading a book (1).jpg` | Excluded from the site and deployment and ignored by Git. Third-party photo permission is unconfirmed. |
-| `images/main photo.png` | Held out of the site and deployment pending approval. |
+| `images/main photo.png` | Original portrait. Held out of the site and deployment because a person is identifiable in the background. |
+| `images/main-photo-public.png` | Selected for Home. A feathered blur obscures the background person’s face and cap logo. The foreground and original dimensions are preserved. |
 
 The selected images are used in the local implementation. Confirm and document rights, any required consent, metadata, and backgrounds before including them in a public upload.
 
@@ -102,8 +104,8 @@ English entries summarize the current implementation or identify held content. K
 | CI-11 | Dance video link | School dance performance | Label translation pending | Label translation pending | YouTube link in §3 | Third-party uploader and rights holder unconfirmed | Public candidate | Shown locally as an external link. |
 | CI-12 | GitHub contact | GitHub profile in Contact | Label translation pending | Label translation pending | Link in §4 | Owner-supplied account | Owner-designated professional contact | Shown locally. Check destination before release. |
 | CI-13 | Email contact | Gmail address and mailto link in Contact | Label translation pending | Label translation pending | Link in §4 | Owner | Explicit owner approval for public display | Shown locally under FR-09. Localize the accessible label. |
-| CI-14 | Profile photograph | `main photo.png` | Held | Held | Local image in §3 | Photographer to confirm | Pending approval | Held out of the site and deployment |
-| CI-15 | Rubik’s cube photograph | `cubik rube.png` | Held | Held | Local image in §3 | Third-party photo permission unconfirmed | Excluded | Excluded from the site and deployment |
+| CI-14 | Profile photograph | `main-photo-public.png` with descriptive alt text | Alt text translation pending | Alt text translation pending | Local portrait in §3 | Photographer to confirm before public release | Edited copy only | Shown locally in Home. Keep the original out of deployment. |
+| CI-15 | Rubik’s cube photograph | `rubiks-cube-public.png` with descriptive alt text | Alt text translation pending | Alt text translation pending | Local photograph in §3 | Photographer to confirm before public release | Edited copy only | Shown locally in Achievements. Keep `cubik rube.png` out of deployment. |
 | CI-16 | Gym photographs | `gym.png` and `gym2.png` with descriptive alt text | Alt text translation pending | Alt text translation pending | Local images in §3 | Rights and consent to confirm | Public candidates after clearance | Selected and shown locally in Fitness |
 | CI-17 | Icons and illustrations | Decorative marks for the menu, achievements, and video link | Review pending | Review pending | Local HTML and CSS | Project implementation | Public candidate | Shown locally |
 | CI-18 | Certificates and academic documents | Approved, non-sensitive textual achievements only | Review pending for approved text | Review pending for approved text | Owner report | Issuing body for documents | Omitted as images or scans | Exclude all document images |
