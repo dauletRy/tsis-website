@@ -3,7 +3,7 @@
 **Status**
 Teacher Checkpoint #01 — Approved on December 2, 2026.
 
-This is an internal planning document. Keep it outside the public deployment because it records restricted information. Owner-supplied facts are the source for the draft and have not been independently verified. Publication requires final owner review. This inventory supports FR-01, FR-04, FR-06–FR-10 and NFR-03–NFR-05 in [T1](01-requirements-and-agile-plan.md).
+This internal inventory records the current English implementation and items held for release review. Keep it outside the public deployment. The owner supplied the personal facts, and the internship summary, QA skills, and spoken languages were checked against the owner’s CV. The original PDF in `private-reference/` is a private source only. Keep it out of Git, website assets, and deployment. This inventory supports FR-01, FR-04, FR-06–FR-10 and NFR-03–NFR-05 in [T1](01-requirements-and-agile-plan.md).
 
 ## 1. Personal profile information
 
@@ -20,14 +20,13 @@ This is an internal planning document. Keep it outside the public deployment bec
 
 ### QA internship
 
-The responsibilities below come from the owner's CV and require owner approval before publication.
+Experience shows the owner-approved summary for the a1qa QA Engineer Internship, completed online from June to July 2026 over 1.5 months. The summary was checked against the owner’s CV and the scope the owner supplied for the website.
 
-- Performed functional and non-functional testing of web and Android applications.
-- Identified and documented 150+ defects across Critical, Major, Average, Minor and Enhancement classifications.
-- Submitted defects in Jira with reproduction steps, expected and actual results, severity and screenshots.
-- Intercepted and analyzed HTTPS traffic using Fiddler to inspect requests and responses and identify network-level defects.
-- Tested Android applications using Android Studio Emulator (AVD) and ADB.
-- Prepared Test Surveys, Test Cases, Acceptance Sheets and Quality Reports.
+- Performed functional and non-functional testing of web and Android applications, including smoke and regression testing. Used the Android Studio emulator and Android Debug Bridge (ADB).
+- Reported defects in Jira and used Fiddler to inspect HTTPS traffic, including API requests and responses.
+- Prepared test cases, test surveys, acceptance sheets, and quality reports.
+
+The CV’s defect-count metric is withheld pending confirmation that it can be disclosed. Client and application identifiers, internal records, and screenshots remain excluded.
 
 ### Technical skills and professional profile
 
@@ -39,81 +38,93 @@ The owner’s CV lists the following skills and knowledge. The internship summar
 | Test documentation | Test Surveys, Test Cases, Acceptance Sheets, Quality Reports, Bug Reports and Checklists |
 | Tools | Jira, Fiddler, Android Studio, ADB, Android Emulator (AVD) and MS Excel |
 | Programming | Python (Basic) |
-| QA fundamentals | Software Development Life Cycle (SDLC), Software Testing Life Cycle (STLC), Defect Lifecycle, Boundary Value Analysis (BVA) and Equivalence Partitioning (EP) |
+| QA fundamentals | Software Development Life Cycle (SDLC), Software Testing Life Cycle (STLC), defect life cycle, boundary value analysis, equivalence partitioning, and black-box testing |
 | Soft skills | Attention to detail, fast learner, analytical thinking, self-organization, deadline-driven and stress-resistant |
 
 Completed coursework is listed separately in the profile table above. Project descriptions and specific project links are pending owner confirmation. A GitHub profile link provides a contact and discovery route.
 
 ## 2. Language profile
 
-| Language | Publication wording |
+| Language | Level shown in About |
 |---|---|
-| Kazakh | Native, as reported by the owner |
-| Russian | Fluent, as reported by the owner |
-| English | C1 (Advanced), self-reported by the owner |
-| Turkish | B1 (Intermediate), certificate reported by the owner |
+| Kazakh | Native |
+| Russian | Fluent |
+| English | C1 |
+| Turkish | B1 |
 
-The website interface languages are Kazakh, Russian and English. Turkish appears only in the language profile. Keep the numerical IELTS result and certificate image out of the public site.
+About lists these as spoken-language skills. The interface is currently English-only. Kazakh and Russian localization remain pending. Keep the numerical IELTS result and certificate images out of the public site.
 
 ## 3. Interests and extracurricular activities
 
-- Rubik’s cube solving, with self-reported solves of around one minute.
-- Chess, with a hobby rating of approximately 1100 on Chess.com. This is a platform rating and should be labeled as such.
-- Fitness and gym, reading books, and a [Telegram reading blog](https://t.me/dausthoughts).
-- Recreational volleyball at school.
-- School dance performance on [third-party YouTube content](https://youtu.be/2_OmxbIOo1c?t=4310). Use an external link only. Do not download or re-upload the video.
+- Achievements shows a self-reported Rubik’s cube personal best of around one minute and a Chess.com rating of 1100. [Chess.com profile](https://www.chess.com/member/yngdawlet)
+- Fitness covers gym training and recreational volleyball. The gallery shows a gym mirror photo and a barbell squat.
+- Reading shows copies of *The Great Gatsby* and *Martin Eden* and links to the owner’s reading channel. [Telegram reading channel](https://t.me/dausthoughts)
+- Dancing links to a performance from the owner’s school years at 1:11:50. Keep the video external. [YouTube performance](https://youtu.be/2_OmxbIOo1c?t=4310)
 
-## 4. Professional links
+### Portfolio images
 
-| Channel | Owner-supplied destination | Status |
-|---|---|---|
-| GitHub | https://github.com/dauletRy | Proposed public. Confirm destination before release. |
-| Telegram | https://t.me/dausthoughts | Proposed public. Confirm destination before release. |
-| Email | `dauletryskul06@gmail.com` | Optional contact link. Publish the address or link only after explicit owner approval. |
+| File | Current use and release status |
+|---|---|
+| `images/book1.jpg` | Selected for Reading. Russian edition of *The Great Gatsby*. |
+| `images/book2.jpg` | Selected for Reading. Russian edition of *Martin Eden*. |
+| `images/gym.png` | Selected for Fitness. Gym mirror photo beside a cable machine. |
+| `images/gym2.png` | Selected for Fitness. Barbell squat in a rack. |
+| `images/cubik rube.png` | Excluded from the site and deployment. Third-party photo permission is unconfirmed. |
+| `images/reading a book (1).jpg` | Excluded from the site and deployment and ignored by Git. Third-party photo permission is unconfirmed. |
+| `images/main photo.png` | Held out of the site and deployment pending approval. |
+
+The selected images are used in the local implementation. Confirm and document rights, any required consent, metadata, and backgrounds before including them in a public upload.
+
+## 4. Contact and Reading links
+
+| Channel | Website section | Owner-supplied destination | Status |
+|---|---|---|---|
+| GitHub | Contact | https://github.com/dauletRy | Owner-designated professional contact. Confirm the live destination before release. |
+| Telegram | Reading | https://t.me/dausthoughts | Owner-approved reading channel link. Confirm the live destination before release. |
+| Gmail | Contact | `mailto:dauletryskul06@gmail.com` | The owner explicitly approved public display of this Gmail address and its clickable email link. |
 
 ## 5. Content inventory
 
-English entries are draft wording or summaries. For Kazakh and Russian, **Review pending** means translation and owner review are needed for supplied content. **Source pending** means wording must wait for facts or assets. URLs remain the same across languages and their labels require translation. **Public candidate** means eligible for publication after approval.
-
-For the updated professional and language entries, the English copy still requires final wording and owner review. Kazakh and Russian require translation and owner review.
+English entries summarize the current implementation or identify held content. Kazakh and Russian entries marked pending still need translation and review for content selected for release. URLs stay the same across languages. Link labels and image alt text require localization. Inclusion in the local implementation records current use. Release still depends on final verification and any applicable approval, rights, or consent checks.
 
 | ID | Content description | English version | Kazakh version | Russian version | Source | Owner or rights holder | Privacy classification | Publication status |
 |---|---|---|---|---|---|---|---|---|
-| CI-01 | Profile and career goal | Ryskul Daulet, Information Systems student and aspiring Machine Learning Engineer | Review pending | Review pending | Owner statement | Owner | Public candidate | Draft |
-| CI-02 | University education | KBTU, third year, Information Systems | Review pending | Review pending | Owner statement | Owner | Public candidate | Draft |
-| CI-03 | Previous school | Taraz Bilim-Innovation Lyceum, 2019–2024 | Review pending | Review pending | Owner statement | Owner | Public candidate | Draft |
-| CI-04 | School award | Graduated with Altyn Belgi | Review pending | Review pending | Owner statement | Owner supplies text | Public candidate | Text only, draft |
-| CI-05 | Completed courses | Seven subjects listed in §1 | Review pending | Review pending | Owner statement | Owner supplies text | Public candidate | Draft |
-| CI-06 | QA internship | QA Engineer Intern at a1qa, June 2026 – July 2026 (1.5 months, online). See §1 for responsibilities. Final wording and review pending. | Translation and review pending | Translation and review pending | Owner-provided QA CV | Owner supplies text | Public candidate, approved factual summary only | Awaiting owner approval |
+| CI-01 | Profile and career goal | Ryskul Daulet, Information Systems student and aspiring Machine Learning Engineer | Review pending | Review pending | Owner statement | Owner | Public candidate | Shown locally |
+| CI-02 | University education | KBTU, third year, Information Systems | Review pending | Review pending | Owner statement | Owner | Public candidate | Shown locally |
+| CI-03 | Previous school | Taraz Bilim-Innovation Lyceum, 2019–2024 | Review pending | Review pending | Owner statement | Owner | Public candidate | Shown locally |
+| CI-04 | School award | Graduated with Altyn Belgi | Held | Held | Owner statement | Owner supplies text | Public candidate | Held out of the current site |
+| CI-05 | Completed courses | Seven subjects listed in §1 | Review pending | Review pending | Owner statement | Owner supplies text | Public candidate | Shown locally |
+| CI-06 | QA internship | QA Engineer Intern at a1qa, June–July 2026, 1.5 months online. See §1 for responsibilities. | Translation and review pending | Translation and review pending | Owner-provided private QA CV and approved scope | Owner supplies text | Approved factual summary only | Shown locally in Experience |
 | CI-07 | Projects and additional skills | Sources for projects and any skills beyond §1 pending | Source pending | Source pending | Owner evidence pending | Pending by project | Public candidate | Held |
-| CI-08 | Spoken languages | Language profile in §2. Final wording and review pending. | Translation and review pending | Translation and review pending | Owner report and QA CV | Owner supplies text | Public candidate | Text only, draft |
-| CI-09 | Hobbies and activities | Rubik’s cube, chess, fitness, reading, recreational volleyball and school dance | Review pending | Review pending | Owner report | Owner supplies text | Public candidate | Draft |
-| CI-10 | Reading blog and Telegram contact | Telegram reading blog and contact | Label review pending | Label review pending | Link in §4 | Owner-supplied account | Public candidate | Check destination and approval |
-| CI-11 | Dance video link | School dance performance | Label review pending | Label review pending | YouTube link in §3 | Third-party uploader and rights holder unconfirmed | Public candidate | External link only, pending review |
-| CI-12 | GitHub contact | GitHub profile | Label review pending | Label review pending | Link in §4 | Owner-supplied account | Public candidate | Check destination and approval |
-| CI-13 | Email contact | Email address in §4 | Label review pending | Label review pending | Owner-supplied address | Owner | Private pending explicit approval | Optional under FR-09. Withhold the address and link until explicitly approved. |
-| CI-14 | Profile photographs | Images and alt text pending | Source pending | Source pending | To be supplied by owner | Photographer to confirm | Public candidate after clearance | Held |
-| CI-15 | Rubik’s cube photographs | Images and alt text pending | Source pending | Source pending | To be supplied by owner | Photographer to confirm | Public candidate after clearance | Held |
-| CI-16 | Gym photographs | Images and alt text pending | Source pending | Source pending | To be supplied by owner | Photographer to confirm | Public candidate after clearance | Held |
-| CI-17 | Icons and illustrations | Accessible labels where relevant, assets pending | Source pending | Source pending | Prefer original CSS or inline SVG | Creator or external licensor | Public candidate | Record source and license if used |
+| CI-08 | Spoken languages | Kazakh (Native), Russian (Fluent), English (C1), Turkish (B1) | Translation and review pending | Translation and review pending | Owner report and private QA CV | Owner supplies text | Public candidate | Shown locally in About |
+| CI-09 | Hobbies and activities | Rubik’s cube personal best, Chess.com rating, fitness, reading, recreational volleyball, and school dance. See §3. | Review pending | Review pending | Owner report | Owner supplies text | Public candidate | Shown locally in Interests |
+| CI-10 | Telegram reading blog | Reading channel link in Reading | Label translation pending | Label translation pending | Link in §4 | Owner-supplied account | Owner-approved for Reading | Shown locally. Check destination before release. |
+| CI-11 | Dance video link | School dance performance | Label translation pending | Label translation pending | YouTube link in §3 | Third-party uploader and rights holder unconfirmed | Public candidate | Shown locally as an external link. |
+| CI-12 | GitHub contact | GitHub profile in Contact | Label translation pending | Label translation pending | Link in §4 | Owner-supplied account | Owner-designated professional contact | Shown locally. Check destination before release. |
+| CI-13 | Email contact | Gmail address and mailto link in Contact | Label translation pending | Label translation pending | Link in §4 | Owner | Explicit owner approval for public display | Shown locally under FR-09. Localize the accessible label. |
+| CI-14 | Profile photograph | `main photo.png` | Held | Held | Local image in §3 | Photographer to confirm | Pending approval | Held out of the site and deployment |
+| CI-15 | Rubik’s cube photograph | `cubik rube.png` | Held | Held | Local image in §3 | Third-party photo permission unconfirmed | Excluded | Excluded from the site and deployment |
+| CI-16 | Gym photographs | `gym.png` and `gym2.png` with descriptive alt text | Alt text translation pending | Alt text translation pending | Local images in §3 | Rights and consent to confirm | Public candidates after clearance | Selected and shown locally in Fitness |
+| CI-17 | Icons and illustrations | Decorative marks for the menu, achievements, and video link | Review pending | Review pending | Local HTML and CSS | Project implementation | Public candidate | Shown locally |
 | CI-18 | Certificates and academic documents | Approved, non-sensitive textual achievements only | Review pending for approved text | Review pending for approved text | Owner report | Issuing body for documents | Omitted as images or scans | Exclude all document images |
-| CI-19 | QA testing experience | Web and Android testing and defect reporting as described in §1. Final wording and review pending. | Translation and review pending | Translation and review pending | Owner-provided QA CV | Owner supplies text | Public candidate, summary only | Awaiting owner approval |
-| CI-20 | QA tools and technologies | Jira, Fiddler, Android Studio, ADB, Android Emulator (AVD) and MS Excel. Final wording and review pending. | Translation and review pending | Translation and review pending | Owner-provided QA CV | Owner supplies text | Public candidate | Awaiting owner approval |
-| CI-21 | Professional test documentation | Document types and internship deliverables listed in §1. Final wording and review pending. | Translation and review pending | Translation and review pending | Owner-provided QA CV | Owner supplies text | Public candidate, descriptions only | Awaiting owner approval |
-| CI-22 | Testing methodologies and fundamentals | Testing types and QA fundamentals listed in §1. Final wording and review pending. | Translation and review pending | Translation and review pending | Owner-provided QA CV | Owner supplies text | Public candidate | Awaiting owner approval |
-| CI-23 | Programming and soft skills | Python (Basic) and owner-reported soft skills listed in §1. Final wording and review pending. | Translation and review pending | Translation and review pending | Owner-provided QA CV | Owner supplies text | Public candidate | Awaiting owner approval |
+| CI-19 | QA testing experience | Web and Android testing and defect reporting as described in §1 | Translation and review pending | Translation and review pending | Owner-provided private QA CV | Owner supplies text | Approved factual summary only | Shown locally in Experience |
+| CI-20 | QA tools and technologies | Jira, Fiddler, Android Studio, ADB, Android Emulator (AVD), and Microsoft Excel | Translation and review pending | Translation and review pending | Owner-provided private QA CV | Owner supplies text | Public candidate | Shown locally in Technical Background |
+| CI-21 | Professional test documentation | Document types and internship deliverables listed in §1 | Translation and review pending | Translation and review pending | Owner-provided private QA CV | Owner supplies text | Descriptions only | Shown locally in Experience and Technical Background |
+| CI-22 | Testing methodologies and fundamentals | Testing types and QA fundamentals listed in §1 | Translation and review pending | Translation and review pending | Owner-provided private QA CV | Owner supplies text | Public candidate | Shown locally in Technical Background |
+| CI-23 | Programming and soft skills | Basic Python and owner-reported soft skills listed in §1 | Translation and review pending | Translation and review pending | Owner-provided private QA CV | Owner supplies text | Public candidate | Shown locally in Technical Background |
+| CI-24 | Reading photographs | `book1.jpg` and `book2.jpg` selected with descriptive alt text. `reading a book (1).jpg` is excluded. | Alt text translation pending for selected images | Alt text translation pending for selected images | Local images in §3 | Rights and consent to confirm. Third-party permission is unconfirmed for the excluded photo. | Selected images are public candidates after clearance | Selected images shown locally in Reading |
 
-For CI-14–CI-16, confirm photographer ownership and permission, check for identifiable third parties, and obtain their consent or choose a different image. Review photo metadata and backgrounds for identifying information. Record the source, rights holder, license and required attribution for every external asset used.
+For images considered for release, confirm photographer ownership and permission, check for identifiable third parties, and obtain their consent or choose a different image. Review photo metadata and backgrounds for identifying information. Record the source, rights holder, license and required attribution for every external asset used.
 
 ## 6. Public, private and omitted classification
 
 | Classification | Treatment |
 |---|---|
-| Public | Profile, education, Altyn Belgi distinction, completed subjects, interests, photographs, professional links and the factual, owner-reported internship summary are eligible for publication only after owner approval and any applicable rights or consent checks. Items marked pending in the content inventory remain unpublished until those conditions are met. Email publication requires explicit owner approval under FR-09 and CI-13. |
-| Private | University GPA, school GPA, numerical IELTS result and private account details. Keep them out of public pages and deployment assets. |
-| Omitted | Document scans or photographs, home address, passwords, private identifiers and unrelated personal information. Exclude these from portfolio content and assets. |
-| Omitted — phone number | Never include the phone number in public website content or deployment assets. |
-| Omitted — internship materials | Exclude private Jira records, internal company information, client details, and private or sensitive testing screenshots from public content and deployment assets. |
+| Public | Release only owner-approved content and assets with documented rights and any required consent. The Gmail address in CI-13 has explicit owner approval under FR-09. Held items stay out until cleared. |
+| Private | University and school GPAs, grades, numerical IELTS result, and private account details. Keep them out of public pages and deployment assets. |
+| Private source only | Keep the original QA CV in `private-reference/`. Exclude the directory and CV from Git, website assets, and deployment. |
+| Omitted | Keep phone numbers, home addresses, private documents and scans, certificates, passwords, private identifiers, and unrelated personal information out of public content and deployment assets. |
+| Omitted — internship materials | Exclude confidential internship and client information, private Jira records, internal company information, application or client identifiers, and private or sensitive testing screenshots. Hold the defect-count metric pending disclosure clearance. |
 
 ## 7. Privacy and ethical risk assessment
 

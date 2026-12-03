@@ -1,14 +1,14 @@
 # Vibe-Coded Personal Website
 
-An individual personal portfolio project for Software Engineering TSIS #01 at Kazakh-British Technical University (KBTU). The site will introduce an Information Systems student, present education and technical experience, and give visitors access to approved work and contact channels. The intended audience includes recruiters, software engineers, instructors, classmates, and other visitors interested in the portfolio.
+An individual personal portfolio project for Software Engineering TSIS #01 at Kazakh-British Technical University (KBTU). The site introduces an Information Systems student and presents education, QA internship experience, interests, and professional contact links. The intended audience includes recruiters, software engineers, instructors, and classmates.
 
 ## Current status
 
-The requirements, content and privacy plan, and software design are documented. Website implementation and deployment are pending.
+An English-only interactive implementation is available locally. It includes a responsive navigation menu, current-section indicators, and a keyboard-operable photo lightbox. Kazakh and Russian localization, final verification, and deployment remain pending.
 
-## Planned website
+## Website structure
 
-The portfolio will use single-page anchor navigation with eight sections in this order.
+The portfolio uses single-page anchor navigation with eight sections in this order.
 
 1. Home
 2. About
@@ -19,7 +19,7 @@ The portfolio will use single-page anchor navigation with eight sections in this
 7. Future Goals
 8. Contact
 
-The planned stack is semantic HTML5, CSS3, and vanilla JavaScript. The site will be static. English will be the initial language, with Kazakh and Russian also available. Changing languages will keep the current section in view. The browser will store only the selected language code.
+The static site uses semantic HTML5, CSS3, and vanilla JavaScript. The HTML includes translation hooks for the planned localization. That work will add a language selector, preserve the current section when switching languages, and store only the selected language code in the browser.
 
 ## File organization
 
@@ -28,24 +28,24 @@ The planned stack is semantic HTML5, CSS3, and vanilla JavaScript. The site will
 | Exists | `docs/` | Requirements, design, diagrams, wireframes, and internal planning records |
 | Exists | `images/` | Local source assets. Review each asset before publication. |
 | Exists | `evidence/` | Local directory for test and submission evidence |
-| Planned | `index.html` | Semantic page structure, section anchors, and initial English content |
-| Planned | `assets/css/styles.css` | Responsive layout and visual styles |
-| Planned | `assets/js/main.js` | Navigation and language-switching behavior |
+| Exists | `index.html` | Semantic page structure, section anchors, and English content |
+| Exists | `assets/css/styles.css` | Responsive layout and visual styles |
+| Exists | `assets/js/main.js` | Menu, active-section tracking, photo lightbox, and motion preferences |
 | Planned | `assets/js/translations.js` | English, Kazakh, and Russian translation dictionary |
 
 ## Local development
 
-Once `index.html` exists, serve the project root over HTTP. With Python 3 installed on Windows, run the following from PowerShell.
+To preview the site locally, serve the project root over loopback HTTP. With Python 3 installed on Windows, run the following from PowerShell.
 
 ```powershell
 py -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open `http://127.0.0.1:8000/` in a browser. Use the same address and port when checking whether the language choice persists across reloads. Press Ctrl+C to stop the server. The planned site requires no build step.
+Open `http://127.0.0.1:8000/` in a browser. Press Ctrl+C to stop the server. The site requires no build step.
 
 ## Planned deployment
 
-The site will use a free InfinityFree subdomain over HTTPS. Upload the website files and individually cleared assets. Keep internal documentation, local evidence, and unapproved assets outside the public deployment.
+Deployment is pending. The site is planned for a free InfinityFree subdomain over HTTPS. Upload only the website files and individually cleared assets. Keep `private-reference/`, internal documentation, local evidence, and uncleared images outside the public deployment.
 
 ## Project documentation
 

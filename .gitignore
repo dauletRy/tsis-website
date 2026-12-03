@@ -44,6 +44,10 @@ node_modules/
 /playwright-report/
 /playwright/.cache/
 
-# Restricted scans already held locally
+# Restricted local images
 /images/ielts certificate.png
 /images/turkish certificate.png
+/images/reading a book (1).jpg
+
+# Private source documents
+/private-reference/
