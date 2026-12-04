@@ -164,6 +164,8 @@ const portfolioTranslations = {
     "contact.github.description": "Take a look at my projects and code.",
 
     "footer.home": "Back to Home",
+    "footer.privacy.title": "Privacy statement",
+    "footer.privacy.body": "This personal portfolio has no accounts, contact forms, or analytics scripts. Your language preference is saved in your browser. The hosting provider may process technical data such as IP addresses and request logs to operate and secure the site. External sites have their own privacy practices.",
 
     "viewer.title": "Photo viewer",
     "viewer.close": "Close photo",
@@ -333,6 +335,8 @@ const portfolioTranslations = {
     "contact.github.description": "Жобаларым мен кодымды көріңіз.",
 
     "footer.home": "Басты бетке оралу",
+    "footer.privacy.title": "Құпиялылық туралы мәлімдеме",
+    "footer.privacy.body": "Бұл жеке портфолиода тіркелгі ашу, байланыс нысаны және аналитика скрипттері жоқ. Таңдаған тіліңіз браузеріңізде сақталады. Хостинг провайдері сайттың жұмысын және қауіпсіздігін қамтамасыз ету үшін IP мекенжайлары мен сұрау журналдары сияқты техникалық деректерді өңдеуі мүмкін. Сыртқы сайттардың өз құпиялылық ережелері бар.",
 
     "viewer.title": "Фотосуретті қарау",
     "viewer.close": "Фотосуретті жабу",
@@ -502,6 +506,8 @@ const portfolioTranslations = {
     "contact.github.description": "Посмотрите мои проекты и код.",
 
     "footer.home": "Вернуться на главную",
+    "footer.privacy.title": "Заявление о конфиденциальности",
+    "footer.privacy.body": "В этом личном портфолио нет учётных записей, форм обратной связи и скриптов аналитики. Выбранный язык сохраняется в вашем браузере. Хостинг-провайдер может обрабатывать технические данные, например IP-адреса и журналы запросов, для работы и защиты сайта. На внешних сайтах действуют собственные правила конфиденциальности.",
 
     "viewer.title": "Просмотр фотографии",
     "viewer.close": "Закрыть фотографию",
