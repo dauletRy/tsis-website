@@ -8,7 +8,7 @@
 
 **Public URL:** [ryskul-daulet.freedev.app](https://ryskul-daulet.freedev.app/)
 
-**Deployed source commit:** `17e4ef3d8e1eb0aea77ec48f24a421bc507d4003`
+**Initial deployed source commit:** `17e4ef3d8e1eb0aea77ec48f24a421bc507d4003`
 
 The runtime source matches the earlier runtime commit `d488f73f81ef3446d2a47c2f37e5537b18bc8da2`. The six approved images came from the local release package. The Git commit that adds this report is a later documentation revision. The source reference above identifies the version used for the upload.
 
@@ -20,7 +20,7 @@ The owner confirmed that the public homepage opens over HTTPS and that the portf
 
 ## Runtime allowlist
 
-The local release used for upload contains exactly ten files.
+The local release used for the initial upload contained exactly ten files.
 
 ```text
 index.html
@@ -36,6 +36,12 @@ images/book2.jpg
 ```
 
 The allowlist excludes Git metadata, internal documentation, private references, the two original photographs, credentials, raw QA evidence and private submission files. The two originals remain reachable through older public Git commits, as documented in T6. The instructor requires the repository to remain public. [T6 privacy finding](06-testing-and-quality-assurance.md#6-security-dependability-and-recovery)
+
+## Favicon follow-up
+
+The updated release adds `assets/favicon.png`, a 64 × 64 PNG prepared from the owner-supplied monogram. The updated `index.html` references it directly. The complete InfinityFree upload folder contains the eleven allowlisted runtime files. An incremental upload needs only the updated `index.html` and `assets/favicon.png` placed at those paths under `htdocs`.
+
+Chrome loaded the updated homepage in a local smoke test. The local favicon URL returned HTTP 200 with the `image/png` content type. Live favicon delivery has yet to be verified.
 
 ## Verification and limits
 

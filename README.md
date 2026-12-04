@@ -49,7 +49,7 @@ Open `http://127.0.0.1:8000/` in a browser. Press Ctrl+C to stop the server. The
 
 ## Deployment
 
-The deployment uses a free InfinityFree subdomain over HTTPS. The runtime consists of `index.html`, `assets/css/styles.css`, `assets/js/main.js`, `assets/js/translations.js`, and the six approved images listed below. Copy only these files into the release directory, then upload its contents directly into `htdocs`. Preserve relative paths and filename case.
+The deployment uses a free InfinityFree subdomain over HTTPS. The current source release uses `index.html`, `assets/css/styles.css`, `assets/js/main.js`, `assets/js/translations.js`, `assets/favicon.png`, and the six approved images listed below. Copy only these files into the release directory, then upload its contents directly into `htdocs`. Preserve relative paths and filename case. The favicon is a 64 × 64 PNG prepared from the owner-supplied monogram.
 
 - `images/main-photo-public.png`
 - `images/rubiks-cube-public.png`
